@@ -1,0 +1,25 @@
+# PHP / system
+/vendor/
+/node_modules/
+*.log
+*.sql
+*.zip
+
+# Environment / secrets
+config.php
+.env
+.env.local
+/.env
+
+# Uploaded assets (don’t store user uploads in git)
+uploads/
+tmp/
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
