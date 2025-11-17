@@ -1,0 +1,1 @@
+<?php require 'views/header.php'; ?><h2>Page not found</h2><?php require 'views/footer.php'; ?>
